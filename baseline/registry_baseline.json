@@ -1,0 +1,37 @@
+{
+    "created_at": "2026-12-29T15:37:32.515454",
+    "registry_data": {
+        "CURRENT_USER_RUN": {
+            "OneDrive": {
+                "value": "\"C:\\Program Files\\Microsoft OneDrive\\OneDrive.exe\" /background",
+                "type": 1
+            },
+            "MicrosoftEdgeAutoLaunch_00B15BE355C8717E1B7A78F2E1D0F504": {
+                "value": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --no-startup-window --win-session-start",
+                "type": 1
+            }
+        },
+        "CURRENT_USER_RUNONCE": {},
+        "LOCAL_MACHINE_RUN": {
+            "SecurityHealth": {
+                "value": "%windir%\\system32\\SecurityHealthSystray.exe",
+                "type": 2
+            },
+            "MuseHub": {
+                "value": "\"C:\\Program Files\\MuseHub\\current\\MuseHub.exe\" \"----ms-protocol:ms-encodedlaunch:App?ContractId=Windows.StartupTask&TaskId=MuseHub\"",
+                "type": 1
+            },
+            "DWAgentMon": {
+                "value": "\"C:\\Program Files\\DWAgent\\native\\dwaglnc.exe\" systray",
+                "type": 1
+            }
+        },
+        "LOCAL_MACHINE_RUNONCE": {},
+        "TEST_REGISTRY": {
+            "TestApplication": {
+                "value": "C:\\Test\\monitoring_test.exe",
+                "type": 1
+            }
+        }
+    }
+}

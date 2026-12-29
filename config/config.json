@@ -1,0 +1,25 @@
+
+{
+    "monitoring": {
+        "interval_seconds": 10,
+        "continuous_monitoring": true
+    },
+    "registry": {
+        "monitor_current_user": true,
+        "monitor_local_machine": true,
+        "monitor_run_keys": true,
+        "monitor_runonce_keys": true,
+        "monitor_test_key": true
+    },
+    "alerts": {
+        "enable_csv_logging": true,
+        "enable_security_analysis": true,
+        "generate_json_report": true,
+        "generate_text_report": true
+    },
+    "risk_levels": {
+        "high": "Sensitive security settings",
+        "medium": "Windows startup modifications",
+        "low": "Ordinary registry modifications"
+    }
+}
